@@ -1,3 +1,5 @@
+# Avinya Foundation Organization Structure
+
 ```mermaid
 flowchart TB
     avinya["Avinya Foundation"]
@@ -45,3 +47,5 @@ flowchart TB
     classDef person fill:#f96;
 ```
 
+
+This reporting outline will be used to inform the design of the Avinya Foundation technology stack.
