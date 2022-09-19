@@ -19,7 +19,7 @@ flowchart TB
     curriculum_focus_leads{{fa:fa-person<br>Curriculum Focus Leads}}
     curriculum_focus_educators{{fa:fa-person<br>Curriculum Focus Educators}}
     tech_liason{{fa:fa-person<br>Technology Liason}}
-    avinya --- avinya_lead
+    avinya -.-> avinya_lead
     tech_lead -.-> |reports to| avinya_lead
     curriculum_lead -.-> |reports to| avinya_lead
     ops_lead -.-> |reports to| avinya_lead
