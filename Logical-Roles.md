@@ -9,13 +9,10 @@ Each of the 6 dimensions used to uniquely determine the role of an actor in the 
 - `Active`
     - 1:1 mapping
     - A boolean column indicating if the person is currently active with respect to Avinya
-- `PersonType`
+- `GlobalType`
     - 1:1 mapping
     - The overarching type of the person, with high-level concepts like `customer` and `employee`.
-- `Organization`
-    - 1:1 mapping
-    - The `Organization` that the person belongs to. This will be a link to an `Organization` in the global data service.
-- `AvinyaType`
+- `FoundationType`
     - 0:many mapping
     - The foundation-specific type of the person. Examples of this include `student`, `parent`, `educator`, `advisor`, etc.
 - `Focus`
@@ -30,7 +27,6 @@ Each of the 6 dimensions used to uniquely determine the role of an actor in the 
 - Samisa, CTO
     - `Active`: true
     - `PersonType`: employee
-    - `Organization`: avinya_foundation
     - `AvinyaType`: technology
     - `Focus`: ()
     - `Level`: 700
