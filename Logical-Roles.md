@@ -26,7 +26,35 @@ Each of the 6 dimensions used to uniquely determine the role of an actor in the 
 
 - Samisa, CTO
     - `Active`: true
-    - `PersonType`: employee
-    - `AvinyaType`: technology
+    - `GlobalType`: employee
+    - `FoundationType`: technology
     - `Focus`: ()
     - `Level`: 700
+
+- Avinya Foundation, Parent Organization
+    - `Active`: true
+    - `GlobalType`: organization
+    - `FoundationType`: ()
+    - `Focus`: ()
+    - `Level`: 1000
+
+- Avinya Acadamy - Bandaragama, Our first School
+    - `Active`: true
+    - `GlobalType`: organization
+    - `FoundationType`: ()
+    - `Focus`: ()
+    - `Level`: 500
+
+- Executive Team, Belongs to Avinya Foundation
+    - `Active`: true
+    - `GlobalType`: team
+    - `FoundationType`: executive
+    - `Focus`: ()
+    - `Level`: 300
+
+- Technology Team, Belongs to Avinya Foundation
+    - `Active`: true
+    - `GlobalType`: team
+    - `FoundationType`: technology
+    - `Focus`: ()
+    - `Level`: 250
