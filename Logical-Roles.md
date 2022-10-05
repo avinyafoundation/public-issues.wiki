@@ -12,7 +12,7 @@ Each of the 6 dimensions used to uniquely determine the role of an actor in the 
 - `GlobalType`
     - 1:1 mapping
     - The overarching type of the person, with high-level concepts like `customer` and `employee`.
-- `AvinyaType`
+- `FoundationType`
     - 0:many mapping
     - The foundation-specific type of the person. Examples of this include `student`, `parent`, `educator`, `advisor`, etc.
 - `Focus`
@@ -27,34 +27,34 @@ Each of the 6 dimensions used to uniquely determine the role of an actor in the 
 - Samisa, CTO
     - `Active`: true
     - `GlobalType`: employee
-    - `AvinyaType`: technology
+    - `FoundationType`: technology
     - `Focus`: ()
     - `Level`: 700
 
 - Avinya Foundation, Parent Organization
     - `Active`: true
     - `GlobalType`: team
-    - `AvinyaType`: employee
+    - `FoundationType`: employee
     - `Focus`: ()
     - `Level`: 1000
 
 - Avinya Acadamy - Bandaragama, Our first School
     - `Active`: true
     - `GlobalType`: team
-    - `AvinyaType`: ()
+    - `FoundationType`: ()
     - `Focus`: ()
     - `Level`: 500
 
 - Executive Team, Belongs to Avinya Foundation
     - `Active`: true
     - `GlobalType`: team
-    - `AvinyaType`: executive
+    - `FoundationType`: executive
     - `Focus`: ()
     - `Level`: 300
 
 - Technology Team, Belongs to Avinya Foundation
     - `Active`: true
     - `GlobalType`: team
-    - `AvinyaType`: technology
+    - `FoundationType`: technology
     - `Focus`: ()
     - `Level`: 250
